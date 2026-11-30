@@ -9,7 +9,7 @@ const stories=[
   g:'linear-gradient(160deg,#2b2b2b,#8a8173)',
   ex:'A winning story from Maisha Film Lab, written and directed by Safina. A quiet look at what stays after something gives way.',
   body:[
-   'Sample page: replace this text with the synopsis, script excerpt or director’s note for BROKEN.',
+   'To be added',
    'The film won at Maisha Film Lab in 2016 and was released in 2018. Safina both wrote and directed it.',
    'Link the full film here: https://www.youtube.com/watch?v=HbLWL3VlcAE'
   ]
@@ -37,7 +37,7 @@ const stories=[
   g:'linear-gradient(160deg,#e9e3d6,#4a5b61)',
   ex:'Written and directed during the pandemic by a nurse who was working it. A finalist in the Kenya Film Commission Mobile Phone Film Competition.',
   body:[
-   'Sample page: replace this with a note on how FRONTLINER was made on a phone while Safina worked in critical care.',
+   'To be added',
    'It was a finalist in the Kenya Film Commission Mobile Phone Film Competition, 2020.',
    'Watch it here: https://www.youtube.com/watch?v=e8j4MpXuUIw'
   ]
@@ -51,7 +51,7 @@ const stories=[
   g:'linear-gradient(200deg,#cfc7b8,#1b1b1b)',
   ex:'A script that earned a Kisima Awards nomination for best short film and a Women in Film Awards nomination for best scriptwriter.',
   body:[
-   'Sample page: add the logline, a scene excerpt and what inspired BLURRED.',
+   'To be updated',
    'Nominated for Best Short Film at the 2021 Kisima Awards.'
   ]
  },
@@ -64,7 +64,7 @@ const stories=[
   g:'linear-gradient(140deg,#10151a,#9aa7ad)',
   ex:'It began as a synopsis for Romantic Comedy KE, won the competition, and grew into the Netflix feature Disconnect.',
   body:[
-   'Sample page: tell the story of how a winning synopsis became a Netflix film.',
+   'To be updated',
    'Original story credit, Disconnect (Netflix), 2018.'
   ]
  },
@@ -111,9 +111,9 @@ const stories=[
   gallery:[],
   t:'Chamaa',cat:'Television',date:'2026',min:4,
   g:'linear-gradient(180deg,#f0eadc,#7d7261)',
-  ex:'A television series currently in writing. Safina is part of the writers’ room.',
+  ex:'A DSTV television series currently in writing. Safina is part of the writers’ room.',
   body:[
-   'Sample page: add what you can share about Chamaa once it is public.'
+   'To be updated'
   ]
  },
  {
@@ -125,7 +125,7 @@ const stories=[
   g:'linear-gradient(160deg,#0d0d0d,#6a6257)',
   ex:'Online monologues co-founded and written by Safina, plus years of live storytelling at Urban Nite, Story Moja and Tales and Stories.',
   body:[
-   'Sample page: add a monologue or a performance note here.'
+   'To be added'
   ]
  }
 ];
