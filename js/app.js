@@ -112,11 +112,11 @@ function App() {
         <${Marquee}/>
         <${Signature}/>
         <${About}/>
+        <${Philosophy}/>
         <${Writing} onOpen=${open}/>
         <${Experience}/>
         <${Pubs}/>
         <${Services}/>
-        <${Philosophy}/>
         <${Testimonials}/>
         <${Contact}/>
       </main>
