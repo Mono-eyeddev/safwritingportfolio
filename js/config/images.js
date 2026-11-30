@@ -7,8 +7,8 @@
    Testimonial photos: 3rd item in each quotes row (content.js).
    ===================================================================== */
 const IMAGES={
- portraitHero:'images/stories/Hero.png',       // e.g. 'images/portrait-hero.jpg'   4:5, at least 1200x1500
- portraitAbout:'images/stories/Potrait.png',      // e.g. 'images/portrait-about.jpg'  4:5, at least 1200x1500
+ portraitHero:'images/Hero.webp',       // e.g. 'images/portrait-hero.jpg'   4:5, at least 1200x1500
+ portraitAbout:'images/Potrait.webp',      // e.g. 'images/portrait-about.jpg'  4:5, at least 1200x1500
  heroBackdrop:'',       // optional wide image behind the hero, about 2400px wide
  philosophyBackdrop:'', // optional moody image behind the closing quote
 };
