@@ -1,23 +1,18 @@
 
 function Signature(){
   return html`
-    <section className="signature-section dark-s relative isolate flex min-h-[85vh] items-center overflow-hidden bg-[#0d0d0d] px-6 py-32 text-[#f4f1ea] md:px-10 md:py-48">
+    <section className="signature-section dark-s relative isolate overflow-hidden bg-[#0d0d0d] px-6 py-16 text-[#f4f1ea] md:px-10 md:py-20">
 
-      <!-- Ambient background -->
-      <div className="signature-glow signature-glow-one" aria-hidden="true"></div>
-      <div className="signature-glow signature-glow-two" aria-hidden="true"></div>
-      <div className="signature-orbit" aria-hidden="true">
-        <div className="signature-orbit-inner"></div>
-      </div>
+      <!-- Pattern background -->
+      <div className="signature-pattern" aria-hidden="true"></div>
+      <div className="signature-pattern-shine" aria-hidden="true"></div>
+      <div className="signature-vignette" aria-hidden="true"></div>
 
-      <!-- Grid texture -->
-      <div className="signature-grid" aria-hidden="true"></div>
+      <div className="relative z-10 mx-auto max-w-6xl">
 
-      <!-- Content -->
-      <div className="relative z-10 mx-auto w-full max-w-6xl">
-        <div className="mb-10 flex items-center gap-4">
-          <span className="h-px w-10 bg-[#c58b57]/70"></span>
-          <span className="text-[10px] uppercase tracking-[.3em] text-white/45">
+        <div className="mb-6 flex items-center gap-3">
+          <span className="h-px w-7 bg-[#c58b57]"></span>
+          <span className="text-[9px] uppercase tracking-[.28em] text-white/50">
             A personal signature
           </span>
         </div>
@@ -27,138 +22,93 @@ function Signature(){
           text="Words are my medium. Stories are my language. Meaning is my purpose."
         />
 
-        <div className="mt-12 flex items-center gap-3">
-          <span className="h-1 w-1 rounded-full bg-[#c58b57]"></span>
-          <span className="text-[10px] uppercase tracking-[.25em] text-white/40">
-            Safina Iqbal · Writer & Storyteller
+        <div className="mt-7 flex items-center gap-3">
+          <span className="text-[9px] uppercase tracking-[.22em] text-white/40">
+            Safina Iqbal
+          </span>
+          <span className="h-px w-8 bg-white/20"></span>
+          <span className="text-[9px] uppercase tracking-[.22em] text-white/40">
+            Writer & Storyteller
           </span>
         </div>
+
       </div>
 
       <style>${`
         .signature-section {
-          isolation: isolate;
-          background:
-            radial-gradient(ellipse at 50% 50%, #171411 0%, #0d0d0d 72%);
+          min-height: 0;
+          background: #0d0d0d;
         }
 
         .signature-words {
-          position: relative;
-          z-index: 2;
-          max-width: 1050px;
+          max-width: 850px;
         }
 
         .dark-s p.display.signature-words {
-          font-size: clamp(2.6rem, 8vw, 7rem);
-          line-height: .99;
-          letter-spacing: -.055em;
+          font-size: clamp(1.8rem, 4.5vw, 4rem);
+          line-height: 1.12;
+          letter-spacing: -.045em;
         }
 
-        .signature-glow {
-          position: absolute;
-          pointer-events: none;
-          border-radius: 50%;
-          filter: blur(90px);
-          will-change: transform;
-        }
-
-        .signature-glow-one {
-          width: 38rem;
-          height: 38rem;
-          top: -20%;
-          right: -12%;
-          background: rgba(174, 112, 62, .16);
-          animation: signatureFloatOne 17s ease-in-out infinite alternate;
-        }
-
-        .signature-glow-two {
-          width: 32rem;
-          height: 32rem;
-          bottom: -35%;
-          left: -10%;
-          background: rgba(215, 197, 169, .09);
-          animation: signatureFloatTwo 21s ease-in-out infinite alternate;
-        }
-
-        .signature-orbit {
-          position: absolute;
-          width: min(75vw, 850px);
-          aspect-ratio: 1;
-          border: 1px solid rgba(244,241,234,.055);
-          border-radius: 50%;
-          top: 50%;
-          left: 70%;
-          transform: translate(-50%, -50%);
-          pointer-events: none;
-          animation: signatureRotate 55s linear infinite;
-        }
-
-        .signature-orbit::before,
-        .signature-orbit::after,
-        .signature-orbit-inner {
-          content: "";
-          position: absolute;
-          border: 1px solid rgba(197,139,87,.12);
-          border-radius: 50%;
-          inset: 12%;
-        }
-
-        .signature-orbit::after {
-          inset: 25%;
-          border-color: rgba(244,241,234,.07);
-        }
-
-        .signature-orbit-inner {
-          inset: 38%;
-          border-color: rgba(197,139,87,.16);
-        }
-
-        .signature-grid {
+        /* Repeating geometric diamond pattern */
+        .signature-pattern {
           position: absolute;
           inset: 0;
           pointer-events: none;
-          opacity: .13;
+          opacity: .2;
           background-image:
-            linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
-          background-size: 75px 75px;
-          mask-image: linear-gradient(to bottom, transparent, black 25%, black 75%, transparent);
+            linear-gradient(45deg, transparent 46%, rgba(244,241,234,.16) 49%, transparent 52%),
+            linear-gradient(-45deg, transparent 46%, rgba(244,241,234,.16) 49%, transparent 52%);
+          background-size: 42px 42px;
+          animation: patternDrift 35s linear infinite;
+          mask-image: linear-gradient(90deg, transparent, black 25%, black 75%, transparent);
         }
 
-        @keyframes signatureFloatOne {
-          0% { transform: translate3d(0,0,0) scale(1); }
-          100% { transform: translate3d(-100px,80px,0) scale(1.2); }
+        /* Soft moving highlight */
+        .signature-pattern-shine {
+          position: absolute;
+          inset: -100% -40%;
+          pointer-events: none;
+          background: linear-gradient(
+            110deg,
+            transparent 40%,
+            rgba(197,139,87,.08) 50%,
+            transparent 60%
+          );
+          animation: patternShine 12s ease-in-out infinite;
         }
 
-        @keyframes signatureFloatTwo {
-          0% { transform: translate3d(0,0,0) scale(1); }
-          100% { transform: translate3d(120px,-70px,0) scale(1.25); }
+        /* Keep edges subtle */
+        .signature-vignette {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          background:
+            linear-gradient(90deg, rgba(13,13,13,.55), transparent 35%, transparent 70%, rgba(13,13,13,.55)),
+            linear-gradient(0deg, #0d0d0d 0%, transparent 30%, transparent 70%, #0d0d0d 100%);
         }
 
-        @keyframes signatureRotate {
-          from { transform: translate(-50%,-50%) rotate(0deg); }
-          to { transform: translate(-50%,-50%) rotate(360deg); }
+        @keyframes patternDrift {
+          from { background-position: 0 0; }
+          to { background-position: 84px 84px; }
+        }
+
+        @keyframes patternShine {
+          0%, 100% { transform: translateX(-20%); opacity: 0; }
+          40%, 60% { opacity: 1; }
+          50% { transform: translateX(20%); }
         }
 
         @media (prefers-reduced-motion: reduce) {
-          .signature-glow,
-          .signature-orbit {
+          .signature-pattern,
+          .signature-pattern-shine {
             animation: none !important;
           }
         }
 
         @media (max-width: 640px) {
-          .signature-orbit {
-            width: 110vw;
-            left: 85%;
-          }
-
-          .signature-glow {
-            filter: blur(65px);
-          }
-
-          .signature-grid {
-            background-size: 50px 50px;
+          .signature-pattern {
+            background-size: 30px 30px;
           }
         }
       `}</style>
