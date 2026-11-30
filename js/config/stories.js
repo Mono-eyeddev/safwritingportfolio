@@ -106,8 +106,8 @@ const stories=[
  },
  {
   id:'story-chamaa',
-  cover:'images/chamaa.webp',
-  wide:'images/chamaa.webp',
+  cover:'images/chama.jpg',
+  wide:'images/chama.jpg',
   gallery:[],
   t:'Chamaa',cat:'Television',date:'2026',min:4,
   g:'linear-gradient(180deg,#f0eadc,#7d7261)',
